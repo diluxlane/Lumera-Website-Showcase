@@ -6,7 +6,7 @@
 
 A digital experience presented by Zyberlane.
 
-[Live Experience](https://lumera-website-alpha.vercel.app/) ·
+[Live Experience](https://lumera-website-zl.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -64,7 +64,7 @@ with GSAP and Lenis; Embla carousel; deployed on Vercel.
 
 Explore the project at:
 
-[Visit Website](https://lumera-website-alpha.vercel.app/)
+[Visit Website](https://lumera-website-zl.vercel.app/)
 
 ## Source Code
 
