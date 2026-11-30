@@ -2,6 +2,8 @@
 
 # LUMÉRA
 
+Inspired by Gireesh Kumar Reddy.
+
 ### The essence of subtle romance
 
 A digital experience presented by Zyberlane.
@@ -79,10 +81,6 @@ through this showcase.
 
 ## Credits & Attribution
 
-LUMÉRA is an authorized portfolio adaptation by Zyberlane, based on the
-original **VELORA** implementation by **Gireesh Kumar Reddy**.
-
-- Original repository: <https://github.com/gireeshkumarreddy/velora>
 - Pinned source commit: `c73f218c9ce74d96610f196e5bd60ee5604ddd58`
 
 Original photography, reference artwork and typefaces remain subject to their
