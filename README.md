@@ -79,7 +79,7 @@ through this showcase.
 
 ## Credits & Attribution
 
-LUMÉRA is an authorized portfolio adaptation by Dilux Lane, based on the
+LUMÉRA is an authorized portfolio adaptation by Zyberlane, based on the
 original **VELORA** implementation by **Gireesh Kumar Reddy**.
 
 - Original repository: <https://github.com/gireeshkumarreddy/velora>
